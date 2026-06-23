@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Трайтэк — О компании</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page">
+  <!-- ШАПКА -->
+  <header class="header">
+    <div class="container header__container">
+      <a class="header__logo" href="index.html" aria-label="Трайтэк — на главную">
+        <img class="header__logo-img" src="images/logo.svg" alt="Трайтэк">
+      </a>
+      <nav class="header__actions" aria-label="Личный кабинет">
+        <button class="btn btn--outline header__btn" type="button">Войти в кабинет</button>
+        <button class="btn btn--outline header__btn" type="button">Оплата услуги</button>
+      </nav>
+      <button class="header__burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+      </button>
+    </div>
+  </header>
+  <!-- БУРГЕР-МЕНЮ -->
+  <div class="menu">
+    <div class="menu__overlay" data-menu-close></div>
+    <nav class="menu__panel" aria-label="Главное меню">
+      <button class="menu__close" type="button" aria-label="Закрыть меню" data-menu-close>&times;</button>
+      <ul class="menu__list">
+        <li class="menu__item"><a class="menu__link" href="index.html">Тарифы</a></li>
+        <li class="menu__item"><a class="menu__link" href="business.html">Готовые предложения</a></li>
+        <li class="menu__item"><a class="menu__link" href="info.html">Полезная информация</a></li>
+        <li class="menu__item"><a class="menu__link" href="about.html">О компании</a></li>
+        <li class="menu__item"><a class="menu__link" href="careers.html">Направления</a></li>
+      </ul>
+    </nav>
+  </div>
+  <main class="main">
+
+    <section class="about">
+      <div class="container">
+
+        <div class="about__head">
+          <img class="about__photo" src="images/director.jpg" alt="Руководитель компании Трайтэк">
+          <div class="about__greeting">
+            <p class="about__greeting-title">Дорогие друзья, я рад приветствовать вас на сайте компании "ТРАЙТЭК"!</p>
+            <p class="about__greeting-text">Для пользователей телекоммуникационных услуг важнейшими аспектами является качество услуги, удобное и понятное обслуживание. Для нас — это главные приоритеты в работе.</p>
+            <p class="about__greeting-text">Наш коллектив — это профессиональная команда из более чем четырехсот человек, которая ежедневно работает с одной целью: сделать наши услуги лучшими.</p>
+            <img class="about__sign" src="images/signature.svg" alt="С уважением, Александр Бедров">
+          </div>
+        </div>
+
+        <div class="about__body">
+          <div class="about__text">
+            <p>Компания «ТРАЙТЭК» — оператор связи Владимирской области, работающий на рынке предоставления телекоммуникационных услуг с 2001 года.</p>
+            <p>К сети «ТРАЙТЭК» подключено более 70 000 домовладений, свыше 5000 предприятий и организаций.</p>
+            <p>«ТРАЙТЭК» прочно занимает лидирующие позиции на рынке телекоммуникационных услуг в городах присутствия Владимирской области. В настоящий момент «ТРАЙТЭК» предоставляет свои услуги в городах и посёлках Александровского, Кольчугинского, Юрьев-Польского, Киржачского, Петушинского, Вязниковского, Гороховецкого, Собинского, Гусь-Хрустального, Муромского и Суздальского районов, и в городе Владимире, в том числе в коттеджных посёлках и садовых некоммерческих товариществах области.</p>
+          </div>
+          <img class="about__office" src="images/office.jpg" alt="Офис Трайтэк">
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ЮРИДИЧЕСКИЕ ДОКУМЕНТЫ -->
+    <section class="licenses">
+      <div class="container">
+        <h2 class="licenses__title">Юридические документы</h2>
+        <div class="licenses__slider">
+          <button class="licenses__arrow licenses__arrow--prev" type="button" aria-label="Назад"><span aria-hidden="true">&lt;</span></button>
+          <ul class="licenses__list">
+            <li class="licenses__item"><img class="licenses__img" src="images/license-1.jpg" alt="Лицензия"></li>
+            <li class="licenses__item"><img class="licenses__img" src="images/license-2.jpg" alt="Лицензия"></li>
+            <li class="licenses__item"><img class="licenses__img" src="images/license-3.jpg" alt="Лицензия"></li>
+          </ul>
+          <button class="licenses__arrow licenses__arrow--next" type="button" aria-label="Вперёд"><span aria-hidden="true">&gt;</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- РЕКВИЗИТЫ -->
+    <section class="requisites">
+      <div class="container requisites__container">
+        <div class="requisites__info">
+          <h2 class="requisites__title">Реквизиты ООО "Трайтэк"</h2>
+          <p class="requisites__line">ИНН 3301013961</p>
+          <p class="requisites__line">ОГРН 1023303153620</p>
+          <p class="requisites__line">Почтовый адрес: 601654, Александровский р-н, Александров г, Октябрьская ул, дом № 8</p>
+          <p class="requisites__line">Телефон: <a href="tel:+78005555806">8 800 5555 806</a></p>
+          <p class="requisites__line">Эл.почта: <a href="mailto:helpdesk@trytek.ru">helpdesk@trytek.ru</a></p>
+        </div>
+        <img class="requisites__photo" src="images/office-interior.jpg" alt="Офис Трайтэк изнутри">
+      </div>
+    </section>
+
+  </main>
+  <!-- ПОДВАЛ -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <div class="footer__col footer__col--contacts">
+        <h2 class="footer__title">Связаться с нами:</h2>
+        <a class="footer__phone" href="tel:+78005555806">8 800 5555 806</a>
+        <ul class="socials footer__socials">
+          <li class="socials__item"><a class="socials__link" href="#" aria-label="Instagram"><img class="socials__icon" src="images/social-instagram.svg" alt=""></a></li>
+          <li class="socials__item"><a class="socials__link" href="#" aria-label="TikTok"><img class="socials__icon" src="images/social-tiktok.svg" alt=""></a></li>
+          <li class="socials__item"><a class="socials__link" href="#" aria-label="ВКонтакте"><img class="socials__icon" src="images/social-vk.svg" alt=""></a></li>
+          <li class="socials__item"><a class="socials__link" href="#" aria-label="Telegram"><img class="socials__icon" src="images/social-telegram.svg" alt=""></a></li>
+          <li class="socials__item"><a class="socials__link" href="#" aria-label="YouTube"><img class="socials__icon" src="images/social-youtube.svg" alt=""></a></li>
+        </ul>
+      </div>
+      <div class="footer__col footer__col--nav">
+        <h2 class="footer__title">Нужное:</h2>
+        <nav class="footer__nav" aria-label="Нужное">
+          <ul class="footer__nav-list">
+            <li class="footer__nav-item"><a class="footer__nav-link" href="about.html">О компании</a></li>
+            <li class="footer__nav-item"><a class="footer__nav-link" href="info.html">Полезное</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer__col footer__col--nav">
+        <h2 class="footer__title">Трайтэк:</h2>
+        <nav class="footer__nav" aria-label="Трайтэк">
+          <ul class="footer__nav-list">
+            <li class="footer__nav-item"><a class="footer__nav-link" href="business.html">Услуги и решения</a></li>
+            <li class="footer__nav-item"><a class="footer__nav-link" href="careers.html">Карьера в Трайтэк</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer__col footer__col--apps">
+        <ul class="footer__apps">
+          <li class="footer__apps-item"><a class="footer__apps-link" href="#" aria-label="Google Play"><img class="footer__apps-img" src="images/badge-google-play.svg" alt="Google Play"></a></li>
+          <li class="footer__apps-item"><a class="footer__apps-link" href="#" aria-label="App Store"><img class="footer__apps-img" src="images/badge-app-store.svg" alt="App Store"></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="js/menu.js"></script>
+</body>
+</html>
